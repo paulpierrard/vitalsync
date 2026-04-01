@@ -1,0 +1,9 @@
+node_modules/
+npm-debug.log*
+yarn.lock
+package-lock.json
+logs/
+*.log
+.env
+.env.local
+docker-data/
