@@ -6,7 +6,10 @@ app.get("/health", (req, res) => {
 });
 
 app.get("/api/activities", (req, res) => {
-  res.json([{ id: 1, name: "Running" }]);
+  res.json([
+    { id: 1, name: "Running" },
+    { id: 2, name: "Pilates" }
+  ]);
 });
 
 app.get("/api/new-endpoint", (req, res) => {
